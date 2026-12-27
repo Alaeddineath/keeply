@@ -1,0 +1,14 @@
+{
+  "name": "Keeply: receipts, returns and warranties",
+  "short_name": "Keeply",
+  "description": "Keep the receipts, return windows and warranties of what you buy, with repairs and a ready claim message. Private and offline.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f7f6",
+  "theme_color": "#0f766e",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
