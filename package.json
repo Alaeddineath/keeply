@@ -1,0 +1,11 @@
+{
+  "name": "keeply",
+  "version": "1.0.0",
+  "description": "Keep the receipts, return windows and warranties of what you buy. No account, no server, works offline.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "python3 -m http.server 8000"
+  }
+}
